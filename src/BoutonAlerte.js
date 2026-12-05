@@ -1,17 +1,23 @@
 import React, { Component } from 'react';
-class BoutonAlerte extends Component{
+
+class BoutonAlerte extends Component {
     constructor(props) {
         super(props);
         this.handleClick = this.handleClick.bind(this);
     }
+
     handleClick() {
-        console.log("Bouton cliqué!")
+        console.log("Bouton cliqué!");
+        alert("Merci pour votre intérêt !");
     }
-    
-    render(){
-        return(
-        <button onClick={this.handleClick}>Affichez dans la console</button>
+
+    render() {
+        return (
+            <button className="event-button" onClick={this.handleClick}>
+                Participer
+            </button>
         );
     }
 }
+
 export default BoutonAlerte;
