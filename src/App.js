@@ -1,11 +1,8 @@
-import React from 'react';
-import BoutonAlerte from './BoutonAlerte';
-
 function App() {
   return (
     <div>
-      <h1>Gestion des événements</h1>
-      <BoutonAlerte />
+      <h1>Bienvenue dans mon application React</h1>
+      <p>Mon application est déployée avec Vercel !</p>
     </div>
   );
 }
